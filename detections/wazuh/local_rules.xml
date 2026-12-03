@@ -1,0 +1,23 @@
+<!-- Validated custom rules for the controlled SOC lab. Review IDs, parents and fields before reuse. -->
+<group name="local,syscheck,powershell,">
+  <rule id="100145" level="10">
+    <if_sid>550</if_sid>
+    <field name="changed_fields" type="pcre2">(^|,\s*)(md5|sha1|sha256)(\s*,|$)</field>
+    <description>SOC: Actual file content modification detected: $(file)</description>
+    <mitre><id>T1565.001</id></mitre>
+    <group>fim,content_modification,</group>
+  </rule>
+  <rule id="100146" level="12" frequency="5" timeframe="60">
+    <if_matched_sid>100145</if_matched_sid>
+    <description>SOC: Possible ransomware behaviour - rapid file content modifications detected.</description>
+    <mitre><id>T1486</id></mitre>
+    <group>ransomware,file_integrity,</group>
+  </rule>
+  <rule id="100147" level="10">
+    <if_sid>91802</if_sid>
+    <field name="win.eventdata.scriptBlockText" type="pcre2">(?i)Ransomware-Lab</field>
+    <description>SOC: PowerShell script block references the monitored ransomware lab directory.</description>
+    <mitre><id>T1059.001</id></mitre>
+    <group>powershell,execution,ransomware_lab,</group>
+  </rule>
+</group>
