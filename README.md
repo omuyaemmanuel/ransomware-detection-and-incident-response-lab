@@ -69,9 +69,9 @@ All testing was performed in an isolated, authorized lab against synthetic data.
 ### Wazuh — Custom Detection Rules
 ![Rule 100145 - File Content Modification](evidence/wazuh/Wazuh-Rule-100145-FileContentModificationDetection.png)
 
-![Rule 100146 - Rapid File Modification](evidence/wazuh/Wazuh-rule-100146.png)
+![Rule 100146 - Rapid File Modification](evidence/wazuh/Wazuh-Rule-100145–FileContentModificationDetection.png)
 
-![Rule 100147 - PowerShell Script Block Detection](evidence/wazuh/Wazuh-Rule-100147-PowerShell-Script-Block-Detection.png)
+![Rule 100147 - PowerShell Script Block Detection](evidence/wazuh/Wazuh-Rule-100147–PowerShell-Script-Block-Detection.png)
 
 ### Splunk — Endpoint Investigation
 ![PowerShell Event ID 4104 - Script Block Logging (Part 1)](evidence/splunk/splunk-powershell-event-id-4104-script-block-logging-(1).png)
