@@ -66,31 +66,37 @@ All testing was performed in an isolated, authorized lab against synthetic data.
 
 ## Evidence Gallery
 
+The screenshots below are stored in the repository's `evidence/` directory. They show the recorded lab telemetry and case-management artifacts; they do not imply deployment of real ransomware.
+
 ### Wazuh — Custom Detection Rules
-![Rule 100145 - File Content Modification](evidence/wazuh/Wazuh-Rule-100145-FileContentModificationDetection.png)
 
-![Rule 100146 - Rapid File Modification](evidence/wazuh/Wazuh-Rule-100145–FileContentModificationDetection.png)
+![Wazuh Rule 100145 — File Content Modification Detection](evidence/wazuh/Wazuh-Rule-100145%E2%80%93FileContentModificationDetection.png)
 
-![Rule 100147 - PowerShell Script Block Detection](evidence/wazuh/Wazuh-Rule-100147–PowerShell-Script-Block-Detection.png)
+![Wazuh Rule 100146 — Rapid File Modification Detection](evidence/wazuh/Rapid-File-Modification-Detection.png)
+
+![Wazuh Rule 100147 — PowerShell Script Block Detection](evidence/wazuh/Wazuh-Rule-100147%E2%80%93PowerShell-Script-Block-Detection.png)
 
 ### Splunk — Endpoint Investigation
-![PowerShell Event ID 4104 - Script Block Logging (Part 1)](evidence/splunk/splunk-powershell-event-id-4104-script-block-logging-(1).png)
 
-![PowerShell Event ID 4104 - Script Block Logging (Part 2)](evidence/splunk/splunk-powershell-event-id-4104-script-block-logging-(2).png)
+![Splunk PowerShell Event ID 4104 — Script Block Logging, page 1](evidence/splunk/splunk-powershell-event-id-4104-script-block-logging-page-1.png)
 
-![Sysmon Event ID 1 - Process Creation](evidence/splunk/splunk-sysmon-event-id-1-process-creation.png)
+![Splunk PowerShell Event ID 4104 — Script Block Logging, page 2](evidence/splunk/splunk-powershell-event-id-4104-script-block-logging-page-2.png)
 
-![Sysmon Event ID 11 - File Creation](evidence/splunk/splunk-sysmon-eventid-11-file-creation.png)
+![Splunk Sysmon Event ID 1 — Process Creation](evidence/splunk/splunk-sysmon-event-id-1-process-creation.png)
+
+![Splunk Sysmon Event ID 11 — File Creation](evidence/splunk/splunk-sysmon-eventid-11-file-creation.png)
 
 ### Suricata — Network Analysis
-![Authenticated LDAP Reconnaissance](evidence/suricata/suricata-ldap-reconnaissance-kali-to-dc01.png)
+
+![Suricata LDAP reconnaissance from Kali Linux to DC01](evidence/suricata/suricata-ldap-reconnaissance-kali-to-dc01.png)
 
 ### DFIR-IRIS — Case Management
-![Case Evidence Registration](evidence/dfir-iris/dfir-iris-case-3-evidence-register.png)
 
-![Case Investigation Overview](evidence/dfir-iris/dfir-iris-case-3-investigation-overview.png)
+![DFIR-IRIS Case 3 — Evidence Register](evidence/dfir-iris/dfir-iris-case-3-evidence-register.png)
 
-![Case Investigation Timeline](evidence/dfir-iris/dfir-iris-case-3-investigation-timeline.png)
+![DFIR-IRIS Case 3 — Investigation Overview](evidence/dfir-iris/dfir-iris-case-3-investigation-overview.png.png)
+
+![DFIR-IRIS Case 3 — Investigation Timeline](evidence/dfir-iris/dfir-iris-case-3-investigation-timeline.png.png)
 
 ## Author
 Emmanuel Omuya — [GitHub repository](https://github.com/omuyaemmanuel/ransomware-detection-and-incident-response-lab)
