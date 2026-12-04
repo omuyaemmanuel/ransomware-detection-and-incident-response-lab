@@ -94,9 +94,9 @@ The screenshots below are stored in the repository's `evidence/` directory. They
 
 ![DFIR-IRIS Case 3 — Evidence Register](evidence/dfir-iris/dfir-iris-case-3-evidence-register.png)
 
-![DFIR-IRIS Case 3 — Investigation Overview](evidence/dfir-iris/dfir-iris-case-3-investigation-overview.png.png)
+![DFIR-IRIS Case 3 — Investigation Overview](evidence/dfir-iris/dfir-iris-case-3-investigation-overview.png)
 
-![DFIR-IRIS Case 3 — Investigation Timeline](evidence/dfir-iris/dfir-iris-case-3-investigation-timeline.png.png)
+![DFIR-IRIS Case 3 — Investigation Timeline](evidence/dfir-iris/dfir-iris-case-3-investigation-timeline.png)
 
 ## Author
 Emmanuel Omuya — [GitHub repository](https://github.com/omuyaemmanuel/ransomware-detection-and-incident-response-lab)
