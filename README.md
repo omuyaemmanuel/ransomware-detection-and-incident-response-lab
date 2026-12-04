@@ -70,7 +70,7 @@ The screenshots below are stored in the repository's `evidence/` directory. They
 
 ### Wazuh — Custom Detection Rules
 
-![Wazuh Rule 100145 — File Content Modification Detection](evidence/wazuh/Wazuh/Wazuh-Rule-100145–FileContentModificationDetection.png)
+![Wazuh Rule 100145 — File Content Modification Detection](evidence/wazuh/Wazuh-Rule-100145–FileContentModificationDetection.png)
 
 ![Wazuh Rule 100146 — Rapid File Modification Detection](evidence/wazuh/Rapid-File-Modification-Detection.png)
 
