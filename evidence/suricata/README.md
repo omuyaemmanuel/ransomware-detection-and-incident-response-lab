@@ -1,3 +1,3 @@
-# Suricata evidence
+# Suricata Evidence
 
-No dedicated screenshot of the authenticated LDAP exchange was identified for this upload. The observation is documented in the network analysis report. Add a sanitized EVE JSON excerpt or exact screenshot when available.
+Screenshot showing Suricata network telemetry for authenticated LDAP reconnaissance from Kali Linux (10.10.10.20) to the Active Directory Domain Controller (10.10.10.11), including LDAP traffic on TCP port 389.
