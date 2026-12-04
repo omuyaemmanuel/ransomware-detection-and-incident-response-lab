@@ -65,4 +65,4 @@ See [the custom rules](detections/wazuh/local_rules.xml). An alert is an investi
 All testing was performed in an isolated, authorized lab against synthetic data. Do not run simulations against systems or data without explicit authorization.
 
 ## Author
-EmmySOC Lab — [GitHub repository](https://github.com/omuyaemmanuel/ransomware-detection-and-incident-response-lab)
+Emmanuel Omuya — [GitHub repository](https://github.com/omuyaemmanuel/ransomware-detection-and-incident-response-lab)
